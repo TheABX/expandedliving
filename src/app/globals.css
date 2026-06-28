@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-charcoal text-white antialiased;
+  }
+
+  ::selection {
+    @apply bg-gold/30 text-white;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto w-full max-w-7xl px-6 lg:px-10;
+  }
+
+  .premium-border {
+    @apply border border-white/[0.08];
+  }
+
+  .premium-border-light {
+    @apply border border-charcoal/[0.08];
+  }
+
+  .text-gradient-gold {
+    @apply bg-gradient-to-r from-gold-light via-gold to-gold-dark bg-clip-text text-transparent;
+  }
+
+  .section-eyebrow {
+    @apply text-[11px] font-medium uppercase tracking-[0.25em] text-gold;
+  }
+
+  .section-eyebrow-dark {
+    @apply text-[11px] font-medium uppercase tracking-[0.25em] text-gold-dark;
+  }
+
+  .hero-enter {
+    animation: heroEnter 0.85s cubic-bezier(0.25, 0.1, 0.25, 1) both;
+  }
+
+  .hero-enter-1 {
+    animation-delay: 0.2s;
+  }
+
+  .hero-enter-2 {
+    animation-delay: 0.4s;
+  }
+
+  .hero-enter-3 {
+    animation-delay: 0.55s;
+  }
+
+  .hero-enter-4 {
+    animation-delay: 0.7s;
+  }
+
+  .header-enter {
+    animation: headerEnter 0.65s cubic-bezier(0.25, 0.1, 0.25, 1) both;
+  }
+
+  .hero-image-enter {
+    animation: heroImageScale 1.5s cubic-bezier(0.25, 0.1, 0.25, 1) both;
+  }
+}
+
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes headerEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroImageScale {
+  from {
+    transform: scale(1.05);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-enter,
+  .header-enter,
+  .hero-image-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
