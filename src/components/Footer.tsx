@@ -31,10 +31,10 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-white/55">
               <li>
                 <a
-                  href="tel:+61000000000"
+                  href="tel:+61429383546"
                   className="transition-colors hover:text-gold"
                 >
-                  +61 (0) 000 000 000
+                  +61 429 383 546
                 </a>
               </li>
               <li>

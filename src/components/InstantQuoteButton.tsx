@@ -1,22 +1,23 @@
 "use client";
 
 import CTAButton from "./CTAButton";
-import { useQuote } from "./QuoteProvider";
 
-interface InstantQuoteButtonProps {
+interface EnquireNowButtonProps {
   variant?: "primary" | "secondary" | "ghost";
   className?: string;
 }
 
-export default function InstantQuoteButton({
+export default function EnquireNowButton({
   variant = "primary",
   className = "",
-}: InstantQuoteButtonProps) {
-  const { openQuote } = useQuote();
-
+}: EnquireNowButtonProps) {
   return (
-    <CTAButton variant={variant} className={className} onClick={openQuote}>
-      Get an Instant Quote
+    <CTAButton
+      href="mailto:hello@expandedliving.com.au"
+      variant={variant}
+      className={className}
+    >
+      Enquire Now
     </CTAButton>
   );
 }

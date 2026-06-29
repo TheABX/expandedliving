@@ -8,7 +8,7 @@ import {
 } from "framer-motion";
 import Image from "next/image";
 import { useRef } from "react";
-import InstantQuoteButton from "./InstantQuoteButton";
+import EnquireNowButton from "./InstantQuoteButton";
 
 export default function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -66,7 +66,7 @@ export default function Hero() {
             </p>
 
             <div className="hero-enter hero-enter-4 mt-9">
-              <InstantQuoteButton />
+              <EnquireNowButton />
             </div>
           </div>
         </div>

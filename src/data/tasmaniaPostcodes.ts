@@ -263,7 +263,7 @@ export function getTasmaniaLocality(input: string): string | null {
   return TASMANIA_LOCALITY_MAP[postcode] ?? null;
 }
 
-export const TASMANIA_ESTIMATED_PRICE = 24957;
+export const TASMANIA_ESTIMATED_PRICE = 63567;
 
 export function formatAudPrice(amount: number): string {
   return new Intl.NumberFormat("en-AU", {

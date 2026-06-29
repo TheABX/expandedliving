@@ -68,6 +68,19 @@ export default function CTAButton({
   const combinedClassName = `${baseStyles} ${variantStyles[variant]} ${className}`;
 
   if (href) {
+    const isSpecialLink =
+      href.startsWith("mailto:") || href.startsWith("tel:");
+
+    if (isSpecialLink) {
+      return (
+        <motion.div {...motionProps} className="inline-block">
+          <a href={href} className={combinedClassName}>
+            {content}
+          </a>
+        </motion.div>
+      );
+    }
+
     return (
       <motion.div {...motionProps} className="inline-block">
         <Link href={href} className={combinedClassName}>

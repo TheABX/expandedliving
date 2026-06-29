@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import InstantQuoteButton from "./InstantQuoteButton";
+import EnquireNowButton from "./InstantQuoteButton";
 import LogoMark from "./LogoMark";
 
 const navLinks = [
@@ -61,7 +61,7 @@ export default function Header() {
         </nav>
 
         <div className="hidden lg:block">
-          <InstantQuoteButton />
+          <EnquireNowButton />
         </div>
 
         <button
@@ -107,7 +107,7 @@ export default function Header() {
                 {link.label}
               </Link>
             ))}
-            <InstantQuoteButton />
+            <EnquireNowButton />
           </div>
         </nav>
       )}
